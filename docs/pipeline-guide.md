@@ -24,14 +24,14 @@ Create a folder like:
 
 * `RND/00-problem-framing-contract.md`
 * `RND/01-discovery-brief.md`
-* `RND/02-evidence-ledger.md`
-* `RND/03-assumption-register.md`
+* `RND/03-evidence-ledger.md`
+* `RND/03A-assumption-register.md`
 * `RND/04-options-matrix.md`
-* `RND/05-decision-log/ADR-0001.md` (optional at first)
-* `RND/06-plan.md`
-* `RND/07-red-team.md`
-* `RND/08-simulation-report.md`
-* `RND/09-teach-brief.md`
+* `RND/05A-decision-log/ADR-0001.md` (optional at first)
+* `RND/05-plan.md`
+* `RND/06-red-team.md`
+* `RND/07-simulation-report.md`
+* `RND/08-teach-brief.md`
 
 Why: this directly fixes **handoff drift, scope amnesia, traceability loss** by making “the handoff” a set of files, not a copy/paste blob. 
 
@@ -120,7 +120,7 @@ Paste this into your Discovery Agent:
 
 **Output files:**
 
-* `RND/02-evidence-ledger.md`
+* `RND/03-evidence-ledger.md`
 * (optional) “Research Notes” appendix
 
 Your research doc is crystal clear: **evidence grounding prevents hallucination laundering** and creates trust/traceability. 
@@ -163,8 +163,8 @@ Paste this into Deep Research:
 **Output files:**
 
 * `RND/04-options-matrix.md`
-* `RND/05-decision-log/ADR-0001.md` (optional but recommended)
-* `RND/06-plan.md`
+* `RND/05A-decision-log/ADR-0001.md` (optional but recommended)
+* `RND/05-plan.md`
 
 Your Deep Research result calls out a major failure mode: **single-path/confirmation bias**. The Options Matrix is the antidote. 
 
@@ -198,7 +198,7 @@ Use your Deep Reasoning step, but force it to output structured artifacts:
 
 ## Step 5: Red Team + Premortem (NEW gate)
 
-**Output file:** `RND/07-red-team.md`
+**Output file:** `RND/06-red-team.md`
 
 Your deep research explicitly recommends a premortem / red-team step to surface hidden failure reasons before you commit. 
 
@@ -217,13 +217,13 @@ Paste this after your plan exists:
 >
 > End with: “What is the simplest version that gets 80% of the value?”
 
-Then: update `RND/03-assumption-register.md` and `RND/06-plan.md` accordingly.
+Then: update `RND/03A-assumption-register.md` and `RND/05-plan.md` accordingly.
 
 ---
 
 ## Step 6: Simulation Before Deployment (NEW — even if it’s “paper sim”)
 
-**Output file:** `RND/08-simulation-report.md`
+**Output file:** `RND/07-simulation-report.md`
 
 Your research calls out “No simulation/testing phase” as a major reason plans fail in reality—and recommends a simulation checklist. 
 
@@ -253,9 +253,9 @@ Now you hand Code Puppy a **stable plan**.
 **Input to Code Puppy should be ONLY:**
 
 * `RND/00` Contract
-* `RND/06` Plan (with acceptance criteria)
-* `RND/03` Assumptions + Test Plan (so it doesn’t implement fantasy dependencies)
-* `RND/07` Red Team mitigations
+* `RND/05` Plan (with acceptance criteria)
+* `RND/03A` Assumptions + Test Plan (so it doesn’t implement fantasy dependencies)
+* `RND/06` Red Team mitigations
 
 This directly reduces handoff drift and “implementation warping intent.” 
 
@@ -263,7 +263,7 @@ This directly reduces handoff drift and “implementation warping intent.”
 
 ## Step 8: Teach Agent (final touch, but also a quality test)
 
-**Output file:** `RND/09-teach-brief.md`
+**Output file:** `RND/08-teach-brief.md`
 
 Your deep research output explicitly includes retrieval practice / knowledge checks as part of teaching artifacts. 
 So: require the Teach Agent to include:
@@ -315,5 +315,5 @@ If you paste me your newly-generated Deep Research output + your current project
 * a filled **Assumption Register**
 * a ranked **Test Plan**
 * a concrete **Options Matrix**
-* and a first draft **RND/06 execution plan** in the exact structure above.
+* and a first draft **RND/05 execution plan** in the exact structure above.
 
